@@ -1,0 +1,5 @@
+# Pinned to the versions the PC dashboard ran on (constraints-local.txt and the
+# PC's .venv on 2026-11-19), so the nightly scan computes what the PC computed.
+pandas==3.0.5
+numpy==2.4.2
+yfinance==1.7.0

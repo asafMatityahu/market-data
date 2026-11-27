@@ -1,0 +1,427 @@
+{
+ "AAPL": {
+  "name": "Apple Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "ADBE": {
+  "name": "Adobe Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "ALHE.TA": {
+  "name": "Alony-Hetz Properties & Investments Ltd",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "AMD": {
+  "name": "Advanced Micro Devices, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "AMOT.TA": {
+  "name": "Amot Investments Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "AMZN": {
+  "name": "Amazon.com, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "ARPT.TA": {
+  "name": "Airport City Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "AVGO": {
+  "name": "Broadcom Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "AZRG.TA": {
+  "name": "Azrieli Group Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "עזריאלי קבוצה"
+ },
+ "BAC": {
+  "name": "Bank of America Corporation",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "BEZQ.TA": {
+  "name": "Bezeq The Israel Telecommunication Corp. Ltd",
+  "exchange": "Tel Aviv",
+  "he": "בזק"
+ },
+ "BIG.TA": {
+  "name": "BIG Shopping Centers Ltd",
+  "exchange": "Tel Aviv",
+  "he": "ביג"
+ },
+ "CAMT.TA": {
+  "name": "Camtek Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "קמטק"
+ },
+ "CEL.TA": {
+  "name": "Cellcom Israel Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "CLIS.TA": {
+  "name": "Clal Insurance Enterprises Holdings Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "כלל עסקי ביטוח"
+ },
+ "COST": {
+  "name": "Costco Wholesale Corporation",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "CRM": {
+  "name": "Salesforce, Inc.",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "CSCO": {
+  "name": "Cisco Systems, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "CVX": {
+  "name": "Chevron Corporation",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "DELG.TA": {
+  "name": "Delta Galil Industries Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "DIS": {
+  "name": "The Walt Disney Company",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "DLEKG.TA": {
+  "name": "Delek Group Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "דלק קבוצה"
+ },
+ "DORL.TA": {
+  "name": "Doral Group Renewable Energy Resources Ltd",
+  "exchange": "Tel Aviv",
+  "he": "דוראל אנרגיה"
+ },
+ "DSCT.TA": {
+  "name": "Israel Discount Bank Limited",
+  "exchange": "Tel Aviv",
+  "he": "דיסקונט"
+ },
+ "ELAL.TA": {
+  "name": "El Al Israel Airlines Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "ENLT.TA": {
+  "name": "Enlight Renewable Energy Ltd",
+  "exchange": "Tel Aviv",
+  "he": "אנלייט אנרגיה"
+ },
+ "ENRG.TA": {
+  "name": "Energix - Renewable Energies Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "ESLT.TA": {
+  "name": "Elbit Systems Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "אלביט מערכות"
+ },
+ "FIBI.TA": {
+  "name": "First International Bank of Israel Ltd",
+  "exchange": "Tel Aviv",
+  "he": "הבינלאומי"
+ },
+ "FORTY.TA": {
+  "name": "Formula Systems (1985) Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "GOOGL": {
+  "name": "Alphabet Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "GS": {
+  "name": "The Goldman Sachs Group, Inc.",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "HARL.TA": {
+  "name": "Harel Insurance Investments & Financial Services Ltd",
+  "exchange": "Tel Aviv",
+  "he": "הראל השקעות"
+ },
+ "HD": {
+  "name": "The Home Depot, Inc.",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "ICL.TA": {
+  "name": "ICL Group Ltd",
+  "exchange": "Tel Aviv",
+  "he": "איי.סי.אל"
+ },
+ "INTC": {
+  "name": "Intel Corporation",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "ISCD.TA": {
+  "name": "Isracard Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "JNJ": {
+  "name": "Johnson & Johnson",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "JPM": {
+  "name": "JPMorgan Chase & Co.",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "KEN.TA": {
+  "name": "Kenon Holdings Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "קנון"
+ },
+ "KO": {
+  "name": "The Coca-Cola Company",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "LUMI.TA": {
+  "name": "Bank Leumi le-Israel B.M.",
+  "exchange": "Tel Aviv",
+  "he": "בנק לאומי"
+ },
+ "MA": {
+  "name": "Mastercard Incorporated",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "MCD": {
+  "name": "McDonald's Corporation",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "META": {
+  "name": "Meta Platforms, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "MGDL.TA": {
+  "name": "Migdal Insurance and Financial Holdings Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "מגדל ביטוח"
+ },
+ "MGOR.TA": {
+  "name": "Mega Or Holdings Ltd",
+  "exchange": "Tel Aviv",
+  "he": "מגה אור"
+ },
+ "MLSR.TA": {
+  "name": "Melisron Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "מליסרון"
+ },
+ "MMHD.TA": {
+  "name": "Menora Mivtachim Holdings Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "מנורה מבטחים החזקות"
+ },
+ "MNRT.TA": {
+  "name": "Menivim - The New Reit Ltd",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "MSFT": {
+  "name": "Microsoft Corporation",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "MTRX.TA": {
+  "name": "Matrix IT Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "MZTF.TA": {
+  "name": "Mizrahi Tefahot Bank Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "מזרחי טפחות"
+ },
+ "NFLX": {
+  "name": "Netflix, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "NICE.TA": {
+  "name": "NICE Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "נייס"
+ },
+ "NVDA": {
+  "name": "NVIDIA Corporation",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "NVMI.TA": {
+  "name": "Nova Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "נובה"
+ },
+ "NVPT.TA": {
+  "name": "Navitas Petroleum, Limited Partnership",
+  "exchange": "Tel Aviv",
+  "he": "נאוויטס פטרוליום"
+ },
+ "NWMD.TA": {
+  "name": "NewMed Energy - Limited Partnership",
+  "exchange": "Tel Aviv",
+  "he": "ניו-מד אנרגי"
+ },
+ "NXSN.TA": {
+  "name": "NextVision Stabilized Systems, Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "נקסט ויז'ן"
+ },
+ "ONE.TA": {
+  "name": "One Software Technologies Ltd",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "OPCE.TA": {
+  "name": "OPC Energy Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "או.פי.סי אנרגיה"
+ },
+ "ORA.TA": {
+  "name": "Ormat Technologies, Inc.",
+  "exchange": "Tel Aviv",
+  "he": "אורמת טכנולוגיות"
+ },
+ "ORCL": {
+  "name": "Oracle Corporation",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "PEP": {
+  "name": "PepsiCo, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "PFE": {
+  "name": "Pfizer Inc.",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "PHOE.TA": {
+  "name": "Phoenix Financial Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "הפניקס"
+ },
+ "POLI.TA": {
+  "name": "Bank Hapoalim B.M.",
+  "exchange": "Tel Aviv",
+  "he": "בנק הפועלים"
+ },
+ "PRTC.TA": {
+  "name": "Priortech Ltd",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "PTBL.TA": {
+  "name": "Property & Building Corp. Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "PTNR.TA": {
+  "name": "Partner Communications Company Ltd.",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "QCOM": {
+  "name": "QUALCOMM Incorporated",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "RIT1.TA": {
+  "name": "Reit 1 Ltd",
+  "exchange": "Tel Aviv",
+  "he": null
+ },
+ "SAE.TA": {
+  "name": "Shufersal Ltd",
+  "exchange": "Tel Aviv",
+  "he": "שופרסל"
+ },
+ "SPEN.TA": {
+  "name": "Shapir Engineering and Industry Ltd",
+  "exchange": "Tel Aviv",
+  "he": "שפיר הנדסה"
+ },
+ "STRS.TA": {
+  "name": "Strauss Group Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "שטראוס"
+ },
+ "TASE.TA": {
+  "name": "The Tel-Aviv Stock Exchange Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "הבורסה לני\"ע בת\"א"
+ },
+ "TEVA.TA": {
+  "name": "Teva Pharmaceutical Industries Limited",
+  "exchange": "Tel Aviv",
+  "he": "טבע"
+ },
+ "THES.TA": {
+  "name": "Thirdeye Systems Ltd",
+  "exchange": "Tel Aviv",
+  "he": "עין שלישית מערכות"
+ },
+ "TSEM.TA": {
+  "name": "Tower Semiconductor Ltd.",
+  "exchange": "Tel Aviv",
+  "he": "טאואר סמיקונדקטור"
+ },
+ "TSLA": {
+  "name": "Tesla, Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "UNH": {
+  "name": "UnitedHealth Group Incorporated",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "V": {
+  "name": "Visa Inc.",
+  "exchange": "NYSE",
+  "he": null
+ },
+ "WMT": {
+  "name": "Walmart Inc.",
+  "exchange": "NasdaqGS",
+  "he": null
+ },
+ "XOM": {
+  "name": "ExxonMobil Holdings Corporation",
+  "exchange": "NYSE",
+  "he": null
+ }
+}

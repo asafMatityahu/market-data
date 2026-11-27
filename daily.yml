@@ -1,0 +1,59 @@
+name: Daily scan
+
+# The ONE writer of data/scan_history.csv.
+#
+# Times: the scanner records a session only after the exchange's local date
+# has rolled over (scanner/session.py, drop_incomplete_bars). US midnight is
+# 04:00 UTC in summer and 05:00 UTC in winter; Israel's is 21:00/22:00 UTC the
+# evening before. 05:20 UTC clears both markets in both seasons. 04:20 UTC is
+# an earlier pass that catches summer, and a second chance if GitHub skips or
+# delays one of them. The scan is idempotent on (ticker, as_of), so a second
+# run on the same day writes nothing new and says so in data/meta.json.
+
+on:
+  schedule:
+    - cron: "20 4 * * *"
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: daily-scan
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      INVESTMENT_MONITOR_SCANNER_DATA: ${{ github.workspace }}/data
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Scan
+        run: python -m pipeline.daily_scan
+
+      - name: Commit data
+        # Runs even when the scan step failed, so meta.json still records why.
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "data: scan $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
