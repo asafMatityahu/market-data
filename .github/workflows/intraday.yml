@@ -58,4 +58,4 @@ jobs:
 
       - name: Commit data
         if: always()
-        run: bash pipeline/commit.sh "data: intraday"
+        run: 'bash pipeline/commit.sh "data: intraday"'

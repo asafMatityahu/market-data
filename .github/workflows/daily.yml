@@ -59,7 +59,7 @@ jobs:
       - name: Commit scan data
         # Runs even when the scan step failed, so meta.json still records why.
         if: always()
-        run: bash pipeline/commit.sh "data: scan"
+        run: 'bash pipeline/commit.sh "data: scan"'
 
       - name: Company figures (rolling weekly refresh)
         continue-on-error: true
@@ -73,4 +73,4 @@ jobs:
 
       - name: Commit search data
         if: always()
-        run: bash pipeline/commit.sh "data: lookup"
+        run: 'bash pipeline/commit.sh "data: lookup"'
