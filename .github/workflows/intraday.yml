@@ -1,0 +1,61 @@
+name: Intraday snapshot
+
+# Writes data/intraday.json (where prices stand right now) and continues the
+# weekly refresh of data/fundamentals.json. It never writes scan_history.csv:
+# scores are computed only on completed sessions, by the daily scan -- but if
+# that scan has not run for 20 hours (GitHub skipped it), this job runs it
+# first, through the same module, so the editions are not left on stale data.
+#
+# Times (UTC, Monday-Friday): Claude's midday edition runs at 13:40 and its
+# evening edition at 20:40 Israel time. 10:10 and 11:10 UTC land before the
+# midday edition in both summer and winter (TASE is trading, the US is in
+# pre-market: futures); 17:10 and 18:10 UTC land before the evening edition
+# (TASE has closed, the US is trading). Two runs per edition: a second chance
+# when GitHub delays or skips a scheduled run.
+
+on:
+  schedule:
+    - cron: "10 10 * * 1-5"
+    - cron: "10 11 * * 1-5"
+    - cron: "10 17 * * 1-5"
+    - cron: "10 18 * * 1-5"
+  workflow_dispatch:
+
+concurrency:
+  group: market-data-writer  # shared with daily.yml: one job writes data/ at a time
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Catch up a missed daily scan
+        env:
+          INVESTMENT_MONITOR_SCANNER_DATA: ${{ github.workspace }}/data
+        run: python -m pipeline.catch_up
+
+      - name: Intraday snapshot
+        run: python -m pipeline.intraday_snapshot
+
+      - name: Company figures (rolling weekly refresh)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python -m pipeline.fundamentals --limit 100
+
+      - name: Commit data
+        if: always()
+        run: bash pipeline/commit.sh "data: intraday"

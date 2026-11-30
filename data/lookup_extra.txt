@@ -1,0 +1,4 @@
+# Extra symbols for the dashboard's stock search, one Yahoo symbol per line.
+# US: the plain symbol (TSM, ASML). Tel Aviv: the symbol with .TA (ELAL.TA).
+# A name added here gets its full stock card from the next morning's run.
+# Lines starting with # are ignored.

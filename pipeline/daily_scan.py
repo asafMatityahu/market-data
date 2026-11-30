@@ -33,8 +33,8 @@ from pathlib import Path
 
 EXPECTED_FORMULA_VERSION = "2338e5a0"
 
-INDICES = ["^GSPC", "^NDX", "^DJI", "^RUT", "^SOX", "^VIX", "TA35.TA", "TA90.TA", "^TA125.TA"]
-UNIVERSE_SESSIONS = 150
+INDICES = ["^GSPC", "^NDX", "^DJI", "^RUT", "^SOX", "^VIX", "^TNX", "TA35.TA", "TA90.TA", "^TA125.TA", "ILS=X"]
+UNIVERSE_SESSIONS = 260  # a year and a bit: MA200 and the one-year change on every stock card
 INDEX_SESSIONS = 520
 
 log = logging.getLogger("daily_scan")

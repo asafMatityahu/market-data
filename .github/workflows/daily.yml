@@ -1,23 +1,36 @@
 name: Daily scan
 
-# The ONE writer of data/scan_history.csv.
+# The ONE writer of data/scan_history.csv, and the daily refresh of the search
+# data (data/lookup.json).
 #
 # Times: the scanner records a session only after the exchange's local date
 # has rolled over (scanner/session.py, drop_incomplete_bars). US midnight is
 # 04:00 UTC in summer and 05:00 UTC in winter; Israel's is 21:00/22:00 UTC the
-# evening before. 05:20 UTC clears both markets in both seasons. 04:20 UTC is
-# an earlier pass that catches summer, and a second chance if GitHub skips or
-# delays one of them. The scan is idempotent on (ticker, as_of), so a second
-# run on the same day writes nothing new and says so in data/meta.json.
+# evening before. 05:20 UTC clears both markets in both seasons. 04:20 and
+# 05:50 UTC are extra chances: GitHub delays or skips scheduled runs at times
+# (2026-11-30: neither 04:20 nor 05:20 fired). The scan is idempotent on
+# (ticker, as_of), so a second run on the same day writes nothing new and says
+# so in data/meta.json. Claude's morning edition reads the repo at 06:40 UTC.
+#
+# A push that changes the code also runs it, so an update shows up at once.
 
 on:
   schedule:
     - cron: "20 4 * * *"
     - cron: "20 5 * * *"
+    - cron: "50 5 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/**"
+      - "pipeline/**"
+      - "lookup/**"
+      - "scanner/**"
+      - "requirements.txt"
   workflow_dispatch:
 
 concurrency:
-  group: daily-scan
+  group: market-data-writer  # shared with intraday.yml: one job writes data/ at a time
   cancel-in-progress: false
 
 permissions:
@@ -26,7 +39,7 @@ permissions:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     env:
       INVESTMENT_MONITOR_SCANNER_DATA: ${{ github.workspace }}/data
     steps:
@@ -43,17 +56,21 @@ jobs:
       - name: Scan
         run: python -m pipeline.daily_scan
 
-      - name: Commit data
+      - name: Commit scan data
         # Runs even when the scan step failed, so meta.json still records why.
         if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "nothing changed"
-            exit 0
-          fi
-          git commit -m "data: scan $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase
-          git push
+        run: bash pipeline/commit.sh "data: scan"
+
+      - name: Company figures (rolling weekly refresh)
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python -m pipeline.fundamentals --limit 150
+
+      - name: Search data (stock cards for every searchable name)
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python -m pipeline.lookup
+
+      - name: Commit search data
+        if: always()
+        run: bash pipeline/commit.sh "data: lookup"
