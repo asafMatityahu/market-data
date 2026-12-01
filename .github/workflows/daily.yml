@@ -8,7 +8,8 @@ name: Daily scan
 # 04:00 UTC in summer and 05:00 UTC in winter; Israel's is 21:00/22:00 UTC the
 # evening before. 05:20 UTC clears both markets in both seasons. 04:20 and
 # 05:50 UTC are extra chances: GitHub delays or skips scheduled runs at times
-# (2026-11-30: neither 04:20 nor 05:20 fired). The scan is idempotent on
+# (2026-11-30 and 2026-12-01: no scheduled run fired at all; until an
+# external scheduler calls workflow_dispatch, a code push also runs it). The scan is idempotent on
 # (ticker, as_of), so a second run on the same day writes nothing new and says
 # so in data/meta.json. Claude's morning edition reads the repo at 06:40 UTC.
 #
