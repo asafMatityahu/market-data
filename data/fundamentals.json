@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-05T14:31:09Z",
+"updated_at": "2026-12-05T14:45:14Z",
 "method": "Yahoo Finance quote summary via yfinance; refreshed weekly per name; ratios computed in lookup.stockcard.valuation",
 "due_before_run": 0,
 "tickers": {
