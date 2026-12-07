@@ -1,6 +1,6 @@
 {
  "sp500": {
-  "fetched_at": "2026-11-30T14:25:58+00:00",
+  "fetched_at": "2026-12-07T15:29:16+00:00",
   "members": {
    "A": {
     "name": "Agilent Technologies",
@@ -56,10 +56,6 @@
    },
    "AEP": {
     "name": "American Electric Power",
-    "sector": "Utilities"
-   },
-   "AES": {
-    "name": "AES Corporation",
     "sector": "Utilities"
    },
    "AFL": {
@@ -1562,6 +1558,10 @@
     "name": "Raymond James Financial",
     "sector": "Financials"
    },
+   "RKT": {
+    "name": "Rocket Companies",
+    "sector": "Financials"
+   },
    "RL": {
     "name": "Ralph Lauren Corporation",
     "sector": "Consumer Discretionary"
@@ -1629,6 +1629,10 @@
    "SMCI": {
     "name": "Supermicro",
     "sector": "Information Technology"
+   },
+   "SN": {
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary"
    },
    "SNA": {
     "name": "Snap-on",
@@ -1717,10 +1721,6 @@
    "TDY": {
     "name": "Teledyne Technologies",
     "sector": "Information Technology"
-   },
-   "TECH": {
-    "name": "Bio-Techne",
-    "sector": "Health Care"
    },
    "TEL": {
     "name": "TE Connectivity",
