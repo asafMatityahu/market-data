@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-06T14:44:47Z",
+  "run_at": "2026-12-07T15:27:50Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -36,17 +36,17 @@
     }
   ],
   "indices": {
-    "^GSPC": "ok: 501 sessions to 2026-12-04",
-    "^NDX": "ok: 501 sessions to 2026-12-04",
-    "^DJI": "ok: 501 sessions to 2026-12-04",
-    "^RUT": "ok: 501 sessions to 2026-12-04",
-    "^SOX": "ok: 501 sessions to 2026-12-04",
-    "^VIX": "ok: 505 sessions to 2026-12-04",
-    "^TNX": "ok: 502 sessions to 2026-12-04",
-    "TA35.TA": "ok: 437 sessions to 2026-12-04",
-    "TA90.TA": "ok: 437 sessions to 2026-12-04",
-    "^TA125.TA": "ok: 438 sessions to 2026-12-04",
-    "ILS=X": "ok: 518 sessions to 2026-12-04"
+    "^GSPC": "ok: 499 sessions to 2026-12-04",
+    "^NDX": "ok: 499 sessions to 2026-12-04",
+    "^DJI": "ok: 499 sessions to 2026-12-04",
+    "^RUT": "ok: 499 sessions to 2026-12-04",
+    "^SOX": "ok: 499 sessions to 2026-12-04",
+    "^VIX": "ok: 502 sessions to 2026-12-04",
+    "^TNX": "ok: 499 sessions to 2026-12-04",
+    "TA35.TA": "ok: 435 sessions to 2026-12-04",
+    "TA90.TA": "ok: 435 sessions to 2026-12-04",
+    "^TA125.TA": "ok: 436 sessions to 2026-12-04",
+    "ILS=X": "ok: 515 sessions to 2026-12-04"
   },
-  "github_run": "47662634843"
+  "github_run": "47854266268"
 }
