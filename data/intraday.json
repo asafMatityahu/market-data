@@ -1,26 +1,26 @@
 {
- "run_at": "2026-12-08T05:39:35Z",
+ "run_at": "2026-12-08T06:04:47Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
-   "price": 7254.25,
+   "price": 7257.75,
    "prev_close": 7231.25,
    "bar_date": "2026-12-08",
    "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": 0.31806395851339264,
-   "volume": 66701.0,
-   "vol_frac": 0.03499451336753318
+   "chg_pct": 0.3664649956784727,
+   "volume": 69494.0,
+   "vol_frac": 0.036459853854715084
   },
   "NQ=F": {
-   "price": 26669.5,
+   "price": 26696.75,
    "prev_close": 26490.75,
    "bar_date": "2026-12-08",
    "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": 0.6747638326585648,
-   "volume": 63948.0,
-   "vol_frac": 0.07397907847875516
+   "chg_pct": 0.7776299274274923,
+   "volume": 65731.0,
+   "vol_frac": 0.07604176530129254
   },
   "^GSPC": {
    "price": 7222.5400390625,
@@ -66,21 +66,17 @@
    "price": 23.260000228881836,
    "prev_close": 21.670000076293945,
    "bar_date": "2026-12-07",
-   "today_bar": true,
+   "today_bar": false,
    "tz": "America/Chicago",
-   "chg_pct": 7.337333396354184,
-   "volume": 0.0,
-   "vol_frac": null
+   "chg_pct": 7.337333396354184
   },
   "^TNX": {
    "price": 5.004000186920166,
    "prev_close": 5.021999835968018,
    "bar_date": "2026-12-07",
-   "today_bar": true,
+   "today_bar": false,
    "tz": "America/Chicago",
-   "chg_pct": -0.3584159624804517,
-   "volume": 0.0,
-   "vol_frac": null
+   "chg_pct": -0.3584159624804517
   },
   "TA35.TA": {
    "price": 4117.56982421875,
@@ -107,12 +103,12 @@
    "chg_pct": -1.968423320329249
   },
   "ILS=X": {
-   "price": 3.3050999641418457,
+   "price": 3.304960012435913,
    "prev_close": 3.2895801067352295,
    "bar_date": "2026-12-08",
    "today_bar": true,
    "tz": "Europe/London",
-   "chg_pct": 0.4717884016516294,
+   "chg_pct": 0.4675340074313361,
    "volume": 0.0,
    "vol_frac": null
   },
