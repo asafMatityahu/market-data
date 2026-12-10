@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T19:45:38Z",
+  "run_at": "2026-12-10T21:00:56Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -18,29 +18,29 @@
   "writes": [
     {
       "provenance": "live",
-      "written": 57,
-      "deduped": 0,
+      "written": 0,
+      "deduped": 57,
       "blocked": 0,
       "by_market": {
         "US": {
-          "written": 33,
-          "deduped": 0,
+          "written": 0,
+          "deduped": 33,
           "blocked": 0
         },
         "IL": {
-          "written": 24,
-          "deduped": 0,
+          "written": 0,
+          "deduped": 24,
           "blocked": 0
         }
       }
     }
   ],
   "indices": {
-    "^GSPC": "ok: 501 sessions to 2026-12-09",
-    "^NDX": "ok: 501 sessions to 2026-12-09",
-    "^DJI": "ok: 501 sessions to 2026-12-09",
-    "^RUT": "ok: 501 sessions to 2026-12-09",
-    "^SOX": "ok: 501 sessions to 2026-12-09",
+    "^GSPC": "ok: 500 sessions to 2026-12-09",
+    "^NDX": "ok: 500 sessions to 2026-12-09",
+    "^DJI": "ok: 500 sessions to 2026-12-09",
+    "^RUT": "ok: 500 sessions to 2026-12-09",
+    "^SOX": "ok: 500 sessions to 2026-12-09",
     "^VIX": "ok: 504 sessions to 2026-12-09",
     "^TNX": "ok: 501 sessions to 2026-12-09",
     "TA35.TA": "ok: 437 sessions to 2026-12-09",
@@ -48,5 +48,5 @@
     "^TA125.TA": "ok: 438 sessions to 2026-12-09",
     "ILS=X": "ok: 517 sessions to 2026-12-09"
   },
-  "github_run": "48631839982"
+  "github_run": "48646413537"
 }
