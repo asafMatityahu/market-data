@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T21:00:56Z",
+  "run_at": "2026-12-10T21:27:59Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -48,5 +48,5 @@
     "^TA125.TA": "ok: 438 sessions to 2026-12-09",
     "ILS=X": "ok: 517 sessions to 2026-12-09"
   },
-  "github_run": "48646413537"
+  "github_run": "48651549583"
 }
