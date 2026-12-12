@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-12T08:42:39Z",
+ "run_at": "2026-12-12T09:27:20Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
@@ -371,196 +371,196 @@
    "chg_pct": 0.1623575614805528
   },
   "POLI.TA": {
-   "price": 7379.0,
-   "prev_close": 7310.0,
-   "bar_date": "2026-12-10",
+   "price": 7425.0,
+   "prev_close": 7379.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.9439124487004014
+   "chg_pct": 0.6233907033473374
   },
   "LUMI.TA": {
-   "price": 7389.0,
-   "prev_close": 7314.0,
-   "bar_date": "2026-12-10",
+   "price": 7460.0,
+   "prev_close": 7389.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.0254306808859637
+   "chg_pct": 0.9608878061984072
   },
   "MZTF.TA": {
-   "price": 21150.0,
-   "prev_close": 21050.0,
-   "bar_date": "2026-12-10",
+   "price": 21330.0,
+   "prev_close": 21150.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.47505938242280443
+   "chg_pct": 0.8510638297872353
   },
   "DSCT.TA": {
-   "price": 3059.0,
-   "prev_close": 3036.0,
-   "bar_date": "2026-12-10",
+   "price": 3071.0,
+   "prev_close": 3059.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.7575757575757569
+   "chg_pct": 0.39228506047728207
   },
   "FIBI.TA": {
-   "price": 21070.0,
-   "prev_close": 20940.0,
-   "bar_date": "2026-12-10",
+   "price": 21020.0,
+   "prev_close": 21070.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.620821394460358
+   "chg_pct": -0.23730422401518902
   },
   "PHOE.TA": {
-   "price": 17980.0,
-   "prev_close": 17740.0,
-   "bar_date": "2026-12-10",
+   "price": 18230.0,
+   "prev_close": 17980.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.3528748590755368
+   "chg_pct": 1.3904338153504003
   },
   "MGDL.TA": {
-   "price": 2175.0,
-   "prev_close": 2121.0,
-   "bar_date": "2026-12-10",
+   "price": 2220.0,
+   "prev_close": 2175.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 2.545968882602545
+   "chg_pct": 2.0689655172413834
   },
   "HARL.TA": {
-   "price": 19290.0,
-   "prev_close": 18980.0,
-   "bar_date": "2026-12-10",
+   "price": 19270.0,
+   "prev_close": 19290.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.6332982086406655
+   "chg_pct": -0.10368066355624928
   },
   "AZRG.TA": {
-   "price": 34040.0,
-   "prev_close": 34760.0,
-   "bar_date": "2026-12-10",
+   "price": 34380.0,
+   "prev_close": 34040.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -2.0713463751438455
+   "chg_pct": 0.9988249118684012
   },
   "MLSR.TA": {
-   "price": 41820.0,
-   "prev_close": 42000.0,
-   "bar_date": "2026-12-10",
+   "price": 42460.0,
+   "prev_close": 41820.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.4285714285714337
+   "chg_pct": 1.5303682448589262
   },
   "BIG.TA": {
-   "price": 71840.0,
-   "prev_close": 72220.0,
-   "bar_date": "2026-12-10",
+   "price": 72180.0,
+   "prev_close": 71840.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.5261700360011057
+   "chg_pct": 0.4732739420935328
   },
   "NICE.TA": {
-   "price": 29450.0,
-   "prev_close": 29250.0,
-   "bar_date": "2026-12-10",
+   "price": 29230.0,
+   "prev_close": 29450.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.6837606837606813
+   "chg_pct": -0.7470288624787824
   },
   "TSEM.TA": {
-   "price": 40950.0,
-   "prev_close": 41600.0,
-   "bar_date": "2026-12-10",
+   "price": 41750.0,
+   "prev_close": 40950.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -1.5625
+   "chg_pct": 1.9536019536019467
   },
   "NVMI.TA": {
-   "price": 100070.0,
-   "prev_close": 103430.0,
-   "bar_date": "2026-12-10",
+   "price": 99260.0,
+   "prev_close": 100070.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -3.2485739147249393
+   "chg_pct": -0.809433396622361
   },
   "CAMT.TA": {
-   "price": 28690.0,
-   "prev_close": 29990.0,
-   "bar_date": "2026-12-10",
+   "price": 27720.0,
+   "prev_close": 28690.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -4.334778259419803
+   "chg_pct": -3.3809689787382413
   },
   "BEZQ.TA": {
-   "price": 720.0,
-   "prev_close": 726.5,
-   "bar_date": "2026-12-10",
+   "price": 759.0,
+   "prev_close": 720.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.8947006194081175
+   "chg_pct": 5.41666666666667
   },
   "PTNR.TA": {
-   "price": 3690.0,
-   "prev_close": 3672.0,
-   "bar_date": "2026-12-10",
+   "price": 3518.0,
+   "prev_close": 3690.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.4901960784313708
+   "chg_pct": -4.66124661246613
   },
   "TEVA.TA": {
-   "price": 12620.0,
-   "prev_close": 12720.0,
-   "bar_date": "2026-12-10",
+   "price": 12670.0,
+   "prev_close": 12620.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.786163522012584
+   "chg_pct": 0.3961965134706924
   },
   "ICL.TA": {
-   "price": 1489.0,
-   "prev_close": 1486.0,
-   "bar_date": "2026-12-10",
+   "price": 1508.0,
+   "prev_close": 1489.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.20188425302827273
+   "chg_pct": 1.2760241773001946
   },
   "ESLT.TA": {
-   "price": 249920.0,
-   "prev_close": 246500.0,
-   "bar_date": "2026-12-10",
+   "price": 253600.0,
+   "prev_close": 249920.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.387423935091281
+   "chg_pct": 1.472471190781044
   },
   "DLEKG.TA": {
-   "price": 8109.0,
-   "prev_close": 8060.0,
-   "bar_date": "2026-12-10",
+   "price": 8020.0,
+   "prev_close": 8109.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.6079404466501348
+   "chg_pct": -1.097545936613642
   },
   "ORA.TA": {
-   "price": 26250.0,
-   "prev_close": 27220.0,
-   "bar_date": "2026-12-10",
+   "price": 27300.0,
+   "prev_close": 26250.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -3.5635562086700934
+   "chg_pct": 4.0000000000000036
   },
   "SAE.TA": {
-   "price": 2935.0,
-   "prev_close": 2966.0,
-   "bar_date": "2026-12-10",
+   "price": 2906.0,
+   "prev_close": 2935.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -1.0451786918408645
+   "chg_pct": -0.9880749574105674
   },
   "STRS.TA": {
-   "price": 11790.0,
-   "prev_close": 11610.0,
-   "bar_date": "2026-12-10",
+   "price": 11920.0,
+   "prev_close": 11790.0,
+   "bar_date": "2026-12-11",
    "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.5503875968992276
+   "chg_pct": 1.1026293469041493
   }
  },
  "markets": {
