@@ -1,7 +1,7 @@
 {
-"updated_at": "2026-12-14T20:57:06Z",
+"updated_at": "2026-12-14T22:58:34Z",
 "method": "Yahoo Finance quote summary via yfinance; refreshed weekly per name; ratios computed in lookup.stockcard.valuation",
-"due_before_run": 21,
+"due_before_run": 0,
 "tickers": {
 "A": {
 "shortName": "Agilent Technologies, Inc.",
