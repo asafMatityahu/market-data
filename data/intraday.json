@@ -1,22 +1,26 @@
 {
- "run_at": "2026-12-16T05:00:58Z",
+ "run_at": "2026-12-16T07:59:56Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
-   "price": 6899.0,
-   "prev_close": 6991.75,
-   "bar_date": "2026-12-15",
-   "today_bar": false,
+   "price": 6999.5,
+   "prev_close": 6899.0,
+   "bar_date": "2026-12-16",
+   "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": -1.3265634497800938
+   "chg_pct": 1.456732859834764,
+   "volume": 166016.0,
+   "vol_frac": 0.08614902802126659
   },
   "NQ=F": {
-   "price": 25748.5,
-   "prev_close": 25987.25,
-   "bar_date": "2026-12-15",
-   "today_bar": false,
+   "price": 26253.75,
+   "prev_close": 25748.5,
+   "bar_date": "2026-12-16",
+   "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": -0.9187197568038208
+   "chg_pct": 1.9622502281686272,
+   "volume": 101353.0,
+   "vol_frac": 0.12277566545681401
   },
   "^GSPC": {
    "price": 6984.580078125,
@@ -59,24 +63,20 @@
    "chg_pct": -3.0733495613700534
   },
   "^VIX": {
-   "price": 25.399999618530273,
-   "prev_close": 24.610000610351562,
-   "bar_date": "2026-12-15",
-   "today_bar": true,
+   "price": 24.610000610351562,
+   "prev_close": 23.25,
+   "bar_date": "2026-12-14",
+   "today_bar": false,
    "tz": "America/Chicago",
-   "chg_pct": 3.2100730946199807,
-   "volume": 0.0,
-   "vol_frac": null
+   "chg_pct": 5.849464990759401
   },
   "^TNX": {
-   "price": 4.8389997482299805,
-   "prev_close": 4.859000205993652,
-   "bar_date": "2026-12-15",
-   "today_bar": true,
+   "price": 4.859000205993652,
+   "prev_close": 4.882999897003174,
+   "bar_date": "2026-12-14",
+   "today_bar": false,
    "tz": "America/Chicago",
-   "chg_pct": -0.4116167301042917,
-   "volume": 0.0,
-   "vol_frac": null
+   "chg_pct": -0.4914948088418081
   },
   "TA35.TA": {
    "price": 4229.2998046875,
@@ -103,12 +103,12 @@
    "chg_pct": 1.8440137896119868
   },
   "ILS=X": {
-   "price": 3.3889999389648438,
+   "price": 3.397439956665039,
    "prev_close": 3.3341000080108643,
    "bar_date": "2026-12-16",
    "today_bar": true,
    "tz": "Europe/London",
-   "chg_pct": 1.646619202245625,
+   "chg_pct": 1.8997615099123344,
    "volume": 0.0,
    "vol_frac": null
   },
