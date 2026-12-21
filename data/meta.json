@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-20T11:15:02Z",
+  "run_at": "2026-12-21T11:52:28Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -41,12 +41,12 @@
     "^DJI": "ok: 501 sessions to 2026-12-18",
     "^RUT": "ok: 501 sessions to 2026-12-18",
     "^SOX": "ok: 501 sessions to 2026-12-18",
-    "^VIX": "ok: 505 sessions to 2026-12-18",
+    "^VIX": "ok: 502 sessions to 2026-12-18",
     "^TNX": "ok: 502 sessions to 2026-12-18",
-    "TA35.TA": "ok: 439 sessions to 2026-12-18",
-    "TA90.TA": "ok: 439 sessions to 2026-12-18",
-    "^TA125.TA": "ok: 440 sessions to 2026-12-18",
-    "ILS=X": "ok: 519 sessions to 2026-12-19"
+    "TA35.TA": "ok: 437 sessions to 2026-12-18",
+    "TA90.TA": "ok: 437 sessions to 2026-12-18",
+    "^TA125.TA": "ok: 438 sessions to 2026-12-18",
+    "ILS=X": "ok: 515 sessions to 2026-12-18"
   },
-  "github_run": "50617886312"
+  "github_run": "50794504601"
 }
