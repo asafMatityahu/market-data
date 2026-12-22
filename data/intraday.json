@@ -1,26 +1,26 @@
 {
- "run_at": "2026-12-22T21:53:37Z",
+ "run_at": "2026-12-22T22:57:48Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
-   "price": 7387.25,
+   "price": 7390.75,
    "prev_close": 7414.75,
    "bar_date": "2026-12-22",
    "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": -0.3708823628578162,
-   "volume": 1142588.0,
-   "vol_frac": 0.7054666272994126
+   "chg_pct": -0.32367915303954664,
+   "volume": 1146114.0,
+   "vol_frac": 0.7076436809074128
   },
   "NQ=F": {
-   "price": 27862.5,
+   "price": 27882.25,
    "prev_close": 28177.5,
    "bar_date": "2026-12-22",
    "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": -1.1179132286398774,
-   "volume": 484516.0,
-   "vol_frac": 0.7149169240848222
+   "chg_pct": -1.047821843669594,
+   "volume": 486119.0,
+   "vol_frac": 0.7172821954676206
   },
   "^GSPC": {
    "price": 7318.06982421875,
@@ -39,8 +39,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -1.3250595870057835,
-   "volume": 1440201000.0,
-   "vol_frac": 0.14806534136866378
+   "volume": 1468391000.0,
+   "vol_frac": 0.15096352153461468
   },
   "^DJI": {
    "price": 49781.23046875,
@@ -93,42 +93,36 @@
    "vol_frac": null
   },
   "TA35.TA": {
-   "price": 4231.52001953125,
-   "prev_close": 4231.9599609375,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 4231.9599609375,
+   "prev_close": 4259.4501953125,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.010395689238806849,
-   "volume": 0.0,
-   "vol_frac": 0.0
+   "chg_pct": -0.6453939620013172
   },
   "TA90.TA": {
-   "price": 3784.919921875,
-   "prev_close": 3791.719970703125,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 3791.719970703125,
+   "prev_close": 3858.47998046875,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.17933942592454066,
-   "volume": 0.0,
-   "vol_frac": 0.0
+   "chg_pct": -1.7302152687990513
   },
   "^TA125.TA": {
-   "price": 4126.4501953125,
-   "prev_close": 4127.509765625,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 4127.509765625,
+   "prev_close": 4165.89013671875,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.02567093411441901,
-   "volume": 0.0,
-   "vol_frac": 0.0
+   "chg_pct": -0.9213006064528684
   },
   "ILS=X": {
-   "price": 3.3320000171661377,
+   "price": 3.333199977874756,
    "prev_close": 3.320650100708008,
    "bar_date": "2026-12-22",
    "today_bar": true,
    "tz": "Europe/London",
-   "chg_pct": 0.34179802490210687,
+   "chg_pct": 0.37793434376214297,
    "volume": 0.0,
    "vol_frac": null
   },
@@ -139,8 +133,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -0.1374232353682281,
-   "volume": 32176324.0,
-   "vol_frac": 0.6791107276401045
+   "volume": 32482204.0,
+   "vol_frac": 0.6855666046187971
   },
   "MSFT": {
    "price": 458.9100036621094,
@@ -149,8 +143,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.032695503812774085,
-   "volume": 16920682.0,
-   "vol_frac": 0.5791389352042555
+   "volume": 18166443.0,
+   "vol_frac": 0.621777210603497
   },
   "GOOGL": {
    "price": 289.9200134277344,
@@ -159,8 +153,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -0.08270961929489618,
-   "volume": 21829512.0,
-   "vol_frac": 0.583332406964017
+   "volume": 21951654.0,
+   "vol_frac": 0.5865963089170885
   },
   "AMZN": {
    "price": 272.8299865722656,
@@ -169,8 +163,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.1905613504973767,
-   "volume": 36600218.0,
-   "vol_frac": 0.836339464510569
+   "volume": 39931937.0,
+   "vol_frac": 0.912471472368
   },
   "NVDA": {
    "price": 134.92999267578125,
@@ -179,8 +173,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -4.602665196023226,
-   "volume": 198927672.0,
-   "vol_frac": 0.6339762367832231
+   "volume": 203071043.0,
+   "vol_frac": 0.6471810299010792
   },
   "META": {
    "price": 732.0399780273438,
@@ -189,8 +183,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.3218159313004074,
-   "volume": 11785991.0,
-   "vol_frac": 0.7695762495502748
+   "volume": 11948904.0,
+   "vol_frac": 0.7802137916579334
   },
   "TSLA": {
    "price": 392.1600036621094,
@@ -199,8 +193,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.15834783257311358,
-   "volume": 18046016.0,
-   "vol_frac": 0.49233979327530897
+   "volume": 18297834.0,
+   "vol_frac": 0.4992100089541049
   },
   "AMD": {
    "price": 475.6400146484375,
@@ -209,8 +203,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -5.802667178536469,
-   "volume": 24586000.0,
-   "vol_frac": 0.8208842351563223
+   "volume": 24680402.0,
+   "vol_frac": 0.8240361554999011
   },
   "AVGO": {
    "price": 388.94000244140625,
@@ -219,8 +213,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -2.713926279199763,
-   "volume": 24186922.0,
-   "vol_frac": 0.6639283206542297
+   "volume": 24454247.0,
+   "vol_frac": 0.6712663621924995
   },
   "CRM": {
    "price": 154.69000244140625,
@@ -229,8 +223,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -0.42484946004417434,
-   "volume": 8501151.0,
-   "vol_frac": 0.8249508007732139
+   "volume": 8508323.0,
+   "vol_frac": 0.8256467709004526
   },
   "ADBE": {
    "price": 205.88999938964844,
@@ -239,8 +233,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.6188730908721416,
-   "volume": 3737146.0,
-   "vol_frac": 0.6361873828048861
+   "volume": 3740962.0,
+   "vol_frac": 0.6368369937788173
   },
   "ORCL": {
    "price": 118.05999755859375,
@@ -249,8 +243,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -2.413626812130931,
-   "volume": 24580207.0,
-   "vol_frac": 0.6177102418033771
+   "volume": 25936442.0,
+   "vol_frac": 0.6517929592431531
   },
   "CSCO": {
    "price": 130.6199951171875,
@@ -259,8 +253,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -0.669205234077952,
-   "volume": 26471425.0,
-   "vol_frac": 0.8642208172633752
+   "volume": 27649708.0,
+   "vol_frac": 0.9026885875941202
   },
   "QCOM": {
    "price": 161.7899932861328,
@@ -269,8 +263,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -2.0345145228752526,
-   "volume": 9559195.0,
-   "vol_frac": 0.7984233152559305
+   "volume": 10286942.0,
+   "vol_frac": 0.859207740346909
   },
   "INTC": {
    "price": 56.869998931884766,
@@ -279,8 +273,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -3.9358138530858344,
-   "volume": 86120062.0,
-   "vol_frac": 0.8277447499231319
+   "volume": 86968741.0,
+   "vol_frac": 0.835901845613797
   },
   "NFLX": {
    "price": 63.20000076293945,
@@ -289,8 +283,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.20612187845927554,
-   "volume": 28335171.0,
-   "vol_frac": 0.6675827900150856
+   "volume": 32200021.0,
+   "vol_frac": 0.7586394963956401
   },
   "JPM": {
    "price": 307.5,
@@ -299,8 +293,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.513191698037474,
-   "volume": 10361667.0,
-   "vol_frac": 1.1978563439467989
+   "volume": 10755332.0,
+   "vol_frac": 1.2433658278589739
   },
   "V": {
    "price": 438.7200012207031,
@@ -309,8 +303,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.3912615770372394,
-   "volume": 4218909.0,
-   "vol_frac": 0.6168405939283973
+   "volume": 4219092.0,
+   "vol_frac": 0.6168673500941949
   },
   "MA": {
    "price": 669.8800048828125,
@@ -319,8 +313,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.652531117288203,
-   "volume": 2609109.0,
-   "vol_frac": 0.8417132294113092
+   "volume": 2764893.0,
+   "vol_frac": 0.8919700234856892
   },
   "GS": {
    "price": 811.47998046875,
@@ -329,8 +323,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -1.1234350677644889,
-   "volume": 1383340.0,
-   "vol_frac": 0.5668311151904544
+   "volume": 1385757.0,
+   "vol_frac": 0.5678214941323019
   },
   "BAC": {
    "price": 46.529998779296875,
@@ -339,8 +333,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -0.7889184105417724,
-   "volume": 27581622.0,
-   "vol_frac": 0.5800220849663458
+   "volume": 30337411.0,
+   "vol_frac": 0.6379743867384214
   },
   "XOM": {
    "price": 158.6699981689453,
@@ -349,8 +343,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.7767827972464012,
-   "volume": 13237426.0,
-   "vol_frac": 0.8772546398663186
+   "volume": 13775830.0,
+   "vol_frac": 0.9129350967106163
   },
   "CVX": {
    "price": 208.2899932861328,
@@ -359,8 +353,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.9580009454489122,
-   "volume": 6865593.0,
-   "vol_frac": 0.807215400316039
+   "volume": 6987348.0,
+   "vol_frac": 0.8215306256819294
   },
   "JNJ": {
    "price": 254.4199981689453,
@@ -369,8 +363,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -0.003928195229985221,
-   "volume": 4969977.0,
-   "vol_frac": 0.5879298739552958
+   "volume": 4979323.0,
+   "vol_frac": 0.5890354711445758
   },
   "UNH": {
    "price": 344.1099853515625,
@@ -379,8 +373,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": -1.3248144665549688,
-   "volume": 4691777.0,
-   "vol_frac": 0.6880825679664155
+   "volume": 4694716.0,
+   "vol_frac": 0.6885135932831032
   },
   "PFE": {
    "price": 26.270000457763672,
@@ -389,8 +383,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.6127914349748353,
-   "volume": 30514505.0,
-   "vol_frac": 0.7835175179282449
+   "volume": 30537583.0,
+   "vol_frac": 0.7841100891424511
   },
   "HD": {
    "price": 330.44000244140625,
@@ -399,8 +393,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.8792297302106622,
-   "volume": 2394571.0,
-   "vol_frac": 0.5039106897658342
+   "volume": 2701936.0,
+   "vol_frac": 0.5685922169203331
   },
   "WMT": {
    "price": 122.94000244140625,
@@ -409,8 +403,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.0521114094750983,
-   "volume": 24531089.0,
-   "vol_frac": 1.0044974756620821
+   "volume": 24589287.0,
+   "vol_frac": 1.0068805636729152
   },
   "COST": {
    "price": 1047.699951171875,
@@ -419,8 +413,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.6631629020741556,
-   "volume": 1784481.0,
-   "vol_frac": 0.7041622767037988
+   "volume": 1785523.0,
+   "vol_frac": 0.7045734534506095
   },
   "PEP": {
    "price": 139.2100067138672,
@@ -429,8 +423,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.739388183120183,
-   "volume": 5429968.0,
-   "vol_frac": 0.552895284274364
+   "volume": 5650451.0,
+   "vol_frac": 0.5753455106776622
   },
   "KO": {
    "price": 93.27999877929688,
@@ -439,8 +433,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.53890925477309,
-   "volume": 14718269.0,
-   "vol_frac": 0.7090404619710656
+   "volume": 15216709.0,
+   "vol_frac": 0.7330523976045873
   },
   "DIS": {
    "price": 132.14999389648438,
@@ -449,8 +443,8 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 1.086206850266258,
-   "volume": 7561568.0,
-   "vol_frac": 0.5614221824919378
+   "volume": 7563264.0,
+   "vol_frac": 0.5615481050547588
   },
   "MCD": {
    "price": 283.9100036621094,
@@ -459,248 +453,200 @@
    "today_bar": true,
    "tz": "America/New_York",
    "chg_pct": 0.8417969188238228,
-   "volume": 3243049.0,
-   "vol_frac": 0.737726412959039
+   "volume": 4251834.0,
+   "vol_frac": 0.9672040864375723
   },
   "POLI.TA": {
-   "price": 7334.0,
-   "prev_close": 7253.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 7253.0,
+   "prev_close": 7281.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.1167792637529317,
-   "volume": 2636973.0,
-   "vol_frac": 0.957296584191412
+   "chg_pct": -0.3845625600878977
   },
   "LUMI.TA": {
-   "price": 7410.0,
-   "prev_close": 7261.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 7261.0,
+   "prev_close": 7295.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 2.0520589450488957,
-   "volume": 3401026.0,
-   "vol_frac": 1.082188088674915
+   "chg_pct": -0.4660726525017145
   },
   "MZTF.TA": {
-   "price": 21050.0,
-   "prev_close": 20640.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 20640.0,
+   "prev_close": 21180.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.9864341085271242,
-   "volume": 383483.0,
-   "vol_frac": 0.7023397191084341
+   "chg_pct": -2.5495750708215303
   },
   "DSCT.TA": {
-   "price": 3063.0,
-   "prev_close": 3020.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 3020.0,
+   "prev_close": 3055.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.4238410596026485,
-   "volume": 2669793.0,
-   "vol_frac": 0.7569167782591203
+   "chg_pct": -1.1456628477905073
   },
   "FIBI.TA": {
-   "price": 21060.0,
-   "prev_close": 20610.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 20610.0,
+   "prev_close": 20900.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 2.183406113537112,
-   "volume": 222851.0,
-   "vol_frac": 1.1969276934847626
+   "chg_pct": -1.3875598086124374
   },
   "PHOE.TA": {
-   "price": 17390.0,
-   "prev_close": 17290.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 17290.0,
+   "prev_close": 17500.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.5783689994216301,
-   "volume": 505708.0,
-   "vol_frac": 0.5887193745913111
+   "chg_pct": -1.200000000000001
   },
   "MGDL.TA": {
-   "price": 2133.0,
-   "prev_close": 2142.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 2142.0,
+   "prev_close": 2180.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.42016806722688926,
-   "volume": 2468231.0,
-   "vol_frac": 0.7300561405884362
+   "chg_pct": -1.7431192660550487
   },
   "HARL.TA": {
-   "price": 18420.0,
-   "prev_close": 18330.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 18330.0,
+   "prev_close": 18570.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.49099836333879043,
-   "volume": 219259.0,
-   "vol_frac": 0.4628052806395126
+   "chg_pct": -1.2924071082390909
   },
   "AZRG.TA": {
-   "price": 33080.0,
-   "prev_close": 33230.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 33230.0,
+   "prev_close": 34250.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.4513993379476333,
-   "volume": 73228.0,
-   "vol_frac": 0.6719185344196756
+   "chg_pct": -2.978102189781018
   },
   "MLSR.TA": {
-   "price": 41020.0,
-   "prev_close": 41420.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 41420.0,
+   "prev_close": 42630.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.965717044905845,
-   "volume": 40341.0,
-   "vol_frac": 0.8375383957405771
+   "chg_pct": -2.8383767300023455
   },
   "BIG.TA": {
-   "price": 77720.0,
-   "prev_close": 77610.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 77610.0,
+   "prev_close": 76790.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.14173431258859281,
-   "volume": 123261.0,
-   "vol_frac": 2.0558439132436237
+   "chg_pct": 1.067847375960418
   },
   "NICE.TA": {
-   "price": 30100.0,
-   "prev_close": 29850.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 29850.0,
+   "prev_close": 29590.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.8375209380234505,
-   "volume": 66456.0,
-   "vol_frac": 0.46203904555314534
+   "chg_pct": 0.878675228117598
   },
   "TSEM.TA": {
-   "price": 44550.0,
-   "prev_close": 47510.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 47510.0,
+   "prev_close": 49650.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -6.230267312144811,
-   "volume": 321378.0,
-   "vol_frac": 0.8316763579294603
+   "chg_pct": -4.310171198388724
   },
   "NVMI.TA": {
-   "price": 97460.0,
-   "prev_close": 103930.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 103930.0,
+   "prev_close": 106280.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -6.2253439815260325,
-   "volume": 101609.0,
-   "vol_frac": 1.29553824782497
+   "chg_pct": -2.2111403838916077
   },
   "CAMT.TA": {
-   "price": 27680.0,
-   "prev_close": 29500.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 29500.0,
+   "prev_close": 31180.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -6.169491525423732,
-   "volume": 265614.0,
-   "vol_frac": 1.4299938867753264
+   "chg_pct": -5.388069275176399
   },
   "BEZQ.TA": {
-   "price": 756.2999877929688,
-   "prev_close": 750.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 750.0,
+   "prev_close": 746.4000244140625,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.8399983723958337,
-   "volume": 2199412.0,
-   "vol_frac": 0.3329197742724214
+   "chg_pct": 0.48231182585551924
   },
   "PTNR.TA": {
-   "price": 3604.0,
-   "prev_close": 3612.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 3612.0,
+   "prev_close": 3630.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.22148394241418012,
-   "volume": 154970.0,
-   "vol_frac": 0.4280320826576713
+   "chg_pct": -0.49586776859503745
   },
   "TEVA.TA": {
-   "price": 13440.0,
-   "prev_close": 13290.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 13290.0,
+   "prev_close": 13050.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 1.1286681715575675,
-   "volume": 617915.0,
-   "vol_frac": 0.5974316092047096
+   "chg_pct": 1.839080459770126
   },
   "ICL.TA": {
-   "price": 1526.0,
-   "prev_close": 1482.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 1482.0,
+   "prev_close": 1491.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 2.9689608636977116,
-   "volume": 1970424.0,
-   "vol_frac": 0.8649112556070239
+   "chg_pct": -0.6036217303822977
   },
   "ESLT.TA": {
-   "price": 279900.0,
-   "prev_close": 283000.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 283000.0,
+   "prev_close": 272800.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -1.0954063604240227,
-   "volume": 78104.0,
-   "vol_frac": 1.1097202824029542
+   "chg_pct": 3.7390029325513163
   },
   "DLEKG.TA": {
-   "price": 8040.0,
-   "prev_close": 7862.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 7862.0,
+   "prev_close": 7861.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 2.2640549478504246,
-   "volume": 267466.0,
-   "vol_frac": 1.0845353776822095
+   "chg_pct": 0.012721027859052825
   },
   "ORA.TA": {
-   "price": 30180.0,
-   "prev_close": 30070.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 30070.0,
+   "prev_close": 29520.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.36581310276022627,
-   "volume": 43581.0,
-   "vol_frac": 0.3861419167457082
+   "chg_pct": 1.8631436314363148
   },
   "SAE.TA": {
-   "price": 2873.0,
-   "prev_close": 2882.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 2882.0,
+   "prev_close": 2966.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": -0.3122831367106227,
-   "volume": 669958.0,
-   "vol_frac": 0.719244402491855
+   "chg_pct": -2.8320971004720197
   },
   "STRS.TA": {
-   "price": 11490.0,
-   "prev_close": 11440.0,
-   "bar_date": "2026-12-22",
-   "today_bar": true,
+   "price": 11440.0,
+   "prev_close": 11500.0,
+   "bar_date": "2026-12-21",
+   "today_bar": false,
    "tz": "Asia/Jerusalem",
-   "chg_pct": 0.43706293706293753,
-   "volume": 116785.0,
-   "vol_frac": 0.8497403520617945
+   "chg_pct": -0.521739130434784
   }
  },
  "markets": {
@@ -714,11 +660,11 @@
   },
   "IL": {
    "names": 24,
-   "trading_today": 24,
-   "up": 15,
-   "down": 9,
+   "trading_today": 0,
+   "up": 0,
+   "down": 0,
    "flat": 0,
-   "median_chg": 0.464030650200864
+   "median_chg": null
   }
  },
  "failures": {}
