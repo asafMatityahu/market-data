@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T13:00:17Z",
+  "run_at": "2026-12-23T11:31:40Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -13,23 +13,23 @@
   "scored": 57,
   "latest_session": {
     "US": "2026-12-21",
-    "IL": "2026-12-21"
+    "IL": "2026-12-22"
   },
   "writes": [
     {
       "provenance": "live",
-      "written": 0,
-      "deduped": 57,
+      "written": 24,
+      "deduped": 33,
       "blocked": 0,
       "by_market": {
+        "IL": {
+          "written": 24,
+          "deduped": 0,
+          "blocked": 0
+        },
         "US": {
           "written": 0,
           "deduped": 33,
-          "blocked": 0
-        },
-        "IL": {
-          "written": 0,
-          "deduped": 24,
           "blocked": 0
         }
       }
@@ -46,7 +46,7 @@
     "TA35.TA": "ok: 438 sessions to 2026-12-21",
     "TA90.TA": "ok: 438 sessions to 2026-12-21",
     "^TA125.TA": "ok: 439 sessions to 2026-12-21",
-    "ILS=X": "ok: 516 sessions to 2026-12-21"
+    "ILS=X": "ok: 517 sessions to 2026-12-22"
   },
-  "github_run": "51063651965"
+  "github_run": "51321487425"
 }
