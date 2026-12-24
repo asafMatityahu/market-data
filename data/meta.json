@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T12:45:44Z",
+  "run_at": "2026-12-24T11:32:05Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -12,41 +12,54 @@
   "fetch_failures": {},
   "scored": 57,
   "latest_session": {
-    "US": "2026-12-21",
-    "IL": "2026-12-22"
+    "US": "2026-12-23",
+    "IL": "2026-12-23"
   },
   "writes": [
     {
       "provenance": "live",
-      "written": 0,
-      "deduped": 57,
+      "written": 57,
+      "deduped": 0,
       "blocked": 0,
       "by_market": {
         "US": {
-          "written": 0,
-          "deduped": 33,
+          "written": 33,
+          "deduped": 0,
           "blocked": 0
         },
         "IL": {
-          "written": 0,
-          "deduped": 24,
+          "written": 24,
+          "deduped": 0,
+          "blocked": 0
+        }
+      }
+    },
+    {
+      "provenance": "gap_fill",
+      "written": 33,
+      "deduped": 0,
+      "blocked": 0,
+      "by_market": {
+        "US": {
+          "written": 33,
+          "deduped": 0,
           "blocked": 0
         }
       }
     }
   ],
   "indices": {
-    "^GSPC": "ok: 500 sessions to 2026-12-21",
-    "^NDX": "ok: 500 sessions to 2026-12-21",
-    "^DJI": "ok: 500 sessions to 2026-12-21",
-    "^RUT": "ok: 500 sessions to 2026-12-21",
-    "^SOX": "ok: 500 sessions to 2026-12-21",
-    "^VIX": "ok: 503 sessions to 2026-12-21",
-    "^TNX": "ok: 500 sessions to 2026-12-21",
-    "TA35.TA": "ok: 438 sessions to 2026-12-21",
-    "TA90.TA": "ok: 438 sessions to 2026-12-21",
-    "^TA125.TA": "ok: 439 sessions to 2026-12-21",
-    "ILS=X": "ok: 517 sessions to 2026-12-22"
+    "^GSPC": "ok: 501 sessions to 2026-12-23",
+    "^NDX": "ok: 501 sessions to 2026-12-23",
+    "^DJI": "ok: 501 sessions to 2026-12-23",
+    "^RUT": "ok: 501 sessions to 2026-12-23",
+    "^SOX": "ok: 501 sessions to 2026-12-23",
+    "^VIX": "ok: 504 sessions to 2026-12-23",
+    "^TNX": "ok: 502 sessions to 2026-12-23",
+    "TA35.TA": "ok: 439 sessions to 2026-12-23",
+    "TA90.TA": "ok: 439 sessions to 2026-12-23",
+    "^TA125.TA": "ok: 440 sessions to 2026-12-23",
+    "ILS=X": "ok: 517 sessions to 2026-12-23"
   },
-  "github_run": "51335451525"
+  "github_run": "51575923695"
 }
