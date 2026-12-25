@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T12:50:39Z",
+  "run_at": "2026-12-25T11:34:26Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -12,41 +12,41 @@
   "fetch_failures": {},
   "scored": 57,
   "latest_session": {
-    "US": "2026-12-23",
-    "IL": "2026-12-23"
+    "US": "2026-12-24",
+    "IL": "2026-12-24"
   },
   "writes": [
     {
       "provenance": "live",
-      "written": 0,
-      "deduped": 57,
+      "written": 57,
+      "deduped": 0,
       "blocked": 0,
       "by_market": {
         "US": {
-          "written": 0,
-          "deduped": 33,
+          "written": 33,
+          "deduped": 0,
           "blocked": 0
         },
         "IL": {
-          "written": 0,
-          "deduped": 24,
+          "written": 24,
+          "deduped": 0,
           "blocked": 0
         }
       }
     }
   ],
   "indices": {
-    "^GSPC": "ok: 501 sessions to 2026-12-23",
-    "^NDX": "ok: 501 sessions to 2026-12-23",
-    "^DJI": "ok: 501 sessions to 2026-12-23",
-    "^RUT": "ok: 501 sessions to 2026-12-23",
-    "^SOX": "ok: 501 sessions to 2026-12-23",
-    "^VIX": "ok: 504 sessions to 2026-12-23",
-    "^TNX": "ok: 502 sessions to 2026-12-23",
-    "TA35.TA": "ok: 439 sessions to 2026-12-23",
-    "TA90.TA": "ok: 439 sessions to 2026-12-23",
-    "^TA125.TA": "ok: 440 sessions to 2026-12-23",
-    "ILS=X": "ok: 517 sessions to 2026-12-23"
+    "^GSPC": "ok: 501 sessions to 2026-12-24",
+    "^NDX": "ok: 501 sessions to 2026-12-24",
+    "^DJI": "ok: 501 sessions to 2026-12-24",
+    "^RUT": "ok: 501 sessions to 2026-12-24",
+    "^SOX": "ok: 501 sessions to 2026-12-24",
+    "^VIX": "ok: 504 sessions to 2026-12-24",
+    "^TNX": "ok: 502 sessions to 2026-12-24",
+    "TA35.TA": "ok: 439 sessions to 2026-12-24",
+    "TA90.TA": "ok: 439 sessions to 2026-12-24",
+    "^TA125.TA": "ok: 440 sessions to 2026-12-24",
+    "ILS=X": "ok: 517 sessions to 2026-12-24"
   },
-  "github_run": "51588574774"
+  "github_run": "51778585005"
 }
