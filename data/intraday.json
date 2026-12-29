@@ -1,26 +1,26 @@
 {
- "run_at": "2026-12-29T22:41:35Z",
+ "run_at": "2026-12-29T23:28:30Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
-   "price": 7452.0,
+   "price": 7449.25,
    "prev_close": 7480.25,
    "bar_date": "2026-12-29",
    "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": -0.3776611744259917,
-   "volume": 811726.0,
-   "vol_frac": 0.5756941788062179
+   "chg_pct": -0.4144246515825012,
+   "volume": 2251.0,
+   "vol_frac": 0.0015964593920766324
   },
   "NQ=F": {
-   "price": 28009.5,
+   "price": 27985.75,
    "prev_close": 28184.75,
    "bar_date": "2026-12-29",
    "today_bar": true,
    "tz": "America/New_York",
-   "chg_pct": -0.621790152476076,
-   "volume": 377161.0,
-   "vol_frac": 0.684563475778522
+   "chg_pct": -0.706055579701792,
+   "volume": 2312.0,
+   "vol_frac": 0.004196379678704698
   },
   "^GSPC": {
    "price": 7393.39990234375,
