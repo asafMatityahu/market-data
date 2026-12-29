@@ -1,6 +1,6 @@
 {
  "sp500": {
-  "fetched_at": "2026-12-22T11:40:16+00:00",
+  "fetched_at": "2026-12-29T12:37:24+00:00",
   "members": {
    "A": {
     "name": "Agilent Technologies",
@@ -161,10 +161,6 @@
    "APTV": {
     "name": "Aptiv",
     "sector": "Consumer Discretionary"
-   },
-   "ARE": {
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate"
    },
    "ARES": {
     "name": "Ares Management",
@@ -1130,6 +1126,10 @@
     "name": "Lockheed Martin",
     "sector": "Industrials"
    },
+   "LNG": {
+    "name": "Cheniere Energy",
+    "sector": "Energy"
+   },
    "LNT": {
     "name": "Alliant Energy",
     "sector": "Utilities"
@@ -1233,10 +1233,6 @@
    "MO": {
     "name": "Altria",
     "sector": "Consumer Staples"
-   },
-   "MOS": {
-    "name": "Mosaic Company (The)",
-    "sector": "Materials"
    },
    "MPC": {
     "name": "Marathon Petroleum",
@@ -1568,6 +1564,10 @@
    },
    "RMD": {
     "name": "ResMed",
+    "sector": "Health Care"
+   },
+   "ROIV": {
+    "name": "Roivant Sciences",
     "sector": "Health Care"
    },
    "ROK": {
