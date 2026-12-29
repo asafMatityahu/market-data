@@ -1,7 +1,7 @@
 {
-"updated_at": "2026-12-29T12:37:23Z",
+"updated_at": "2026-12-29T13:43:50Z",
 "method": "Yahoo Finance quote summary via yfinance; refreshed weekly per name; ratios computed in lookup.stockcard.valuation",
-"due_before_run": 0,
+"due_before_run": 2,
 "tickers": {
 "A": {
 "shortName": "Agilent Technologies, Inc.",
@@ -7825,6 +7825,32 @@
 "numberOfAnalystOpinions": 24,
 "fetched": "2026-12-26T11:48:03+00:00"
 },
+"LNG": {
+"shortName": "Cheniere Energy, Inc.",
+"longName": "Cheniere Energy, Inc.",
+"currency": "USD",
+"financialCurrency": "USD",
+"exchange": "NYQ",
+"quoteType": "EQUITY",
+"sector": "Energy",
+"industry": "Oil & Gas Midstream",
+"trailingEps": 14.28,
+"forwardEps": 23.00554,
+"trailingPE": 22.0,
+"forwardPE": 13.655841,
+"pegRatio": 0.65,
+"priceToSalesTrailing12Months": 2.8296006,
+"debtToEquity": 231.295,
+"sharesOutstanding": 204203914,
+"totalRevenue": 22671998976,
+"marketCap": 64152702976,
+"dividendYield": 0.8,
+"earningsTimestamp": 1793277000,
+"earningsTimestampStart": 1803562200,
+"earningsTimestampEnd": 1803562200,
+"numberOfAnalystOpinions": 20,
+"fetched": "2026-12-29T13:43:50+00:00"
+},
 "LNT": {
 "shortName": "Alliant Energy Corporation",
 "longName": "Alliant Energy Corporation",
@@ -11166,6 +11192,30 @@
 "earningsTimestampEnd": 1801170000,
 "numberOfAnalystOpinions": 17,
 "fetched": "2026-12-26T11:59:11+00:00"
+},
+"ROIV": {
+"shortName": "Roivant Sciences Ltd.",
+"longName": "Roivant Sciences Ltd.",
+"currency": "USD",
+"financialCurrency": "USD",
+"exchange": "NMS",
+"quoteType": "EQUITY",
+"sector": "Healthcare",
+"industry": "Biotechnology",
+"trailingEps": -0.68,
+"forwardEps": -1.43253,
+"forwardPE": -30.610178,
+"priceToSalesTrailing12Months": 773.38055,
+"debtToEquity": 2.319,
+"sharesOutstanding": 724561460,
+"totalRevenue": 41082000,
+"marketCap": 31772018688,
+"dividendYield": 0.0,
+"earningsTimestamp": 1794231000,
+"earningsTimestampStart": 1801747800,
+"earningsTimestampEnd": 1801747800,
+"numberOfAnalystOpinions": 11,
+"fetched": "2026-12-29T13:43:50+00:00"
 },
 "ROK": {
 "shortName": "Rockwell Automation, Inc.",
