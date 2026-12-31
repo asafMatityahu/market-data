@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T22:38:01Z",
+ "run_at": "2026-12-31T23:28:07Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
@@ -117,12 +117,12 @@
    "chg_pct": 0.011889147626353846
   },
   "ILS=X": {
-   "price": 3.379199981689453,
+   "price": 3.3791000843048096,
    "prev_close": 3.305579900741577,
    "bar_date": "2026-12-31",
    "today_bar": true,
    "tz": "Europe/London",
-   "chg_pct": 2.227145709936096,
+   "chg_pct": 2.2241236264396003,
    "volume": 0.0,
    "vol_frac": null
   },
