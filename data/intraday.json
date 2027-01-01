@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T22:40:24Z",
+ "run_at": "2027-01-01T23:30:03Z",
  "note": "Intraday prices from Yahoo (delayed ~15-20 min). Not a completed session; no scanner score is computed on it.",
  "symbols": {
   "ES=F": {
