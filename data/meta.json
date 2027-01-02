@@ -1,5 +1,5 @@
 {
-  "run_at": "2027-01-01T13:59:32Z",
+  "run_at": "2027-01-02T11:31:25Z",
   "formula_version": "2338e5a0",
   "versions": {
     "python": "3.12.16",
@@ -13,23 +13,23 @@
   "scored": 57,
   "latest_session": {
     "US": "2026-12-31",
-    "IL": "2026-12-31"
+    "IL": "2027-01-01"
   },
   "writes": [
     {
       "provenance": "live",
-      "written": 0,
-      "deduped": 57,
+      "written": 24,
+      "deduped": 33,
       "blocked": 0,
       "by_market": {
+        "IL": {
+          "written": 24,
+          "deduped": 0,
+          "blocked": 0
+        },
         "US": {
           "written": 0,
           "deduped": 33,
-          "blocked": 0
-        },
-        "IL": {
-          "written": 0,
-          "deduped": 24,
           "blocked": 0
         }
       }
@@ -43,10 +43,10 @@
     "^SOX": "ok: 501 sessions to 2026-12-31",
     "^VIX": "ok: 504 sessions to 2026-12-31",
     "^TNX": "ok: 502 sessions to 2026-12-31",
-    "TA35.TA": "ok: 440 sessions to 2026-12-31",
-    "TA90.TA": "ok: 440 sessions to 2026-12-31",
-    "^TA125.TA": "ok: 441 sessions to 2026-12-31",
+    "TA35.TA": "ok: 441 sessions to 2027-01-01",
+    "TA90.TA": "ok: 441 sessions to 2027-01-01",
+    "^TA125.TA": "ok: 442 sessions to 2027-01-01",
     "ILS=X": "ok: 516 sessions to 2026-12-31"
   },
-  "github_run": "53148485971"
+  "github_run": "53291241047"
 }
